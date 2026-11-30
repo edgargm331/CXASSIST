@@ -1,0 +1,20 @@
+{
+  "name": "Cx Assist — Cirugía General & Guardia Quirúrgica",
+  "short_name": "Cx Assist",
+  "description": "Asistente clínico offline para Cirugía General y guardia quirúrgica: 16 escalas (Alvarado, Tokio TG18, BISAP, Hinchey, Child-Pugh/MELD-Na, Caprini, Clavien-Dindo, Blatchford, ATLS), protocolos quirúrgicos, recetas Art. 29-30 RIS, notas NOM-004 (Preop/Postqx), laboratorios, rol de guardias y respaldo cifrado.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
+  "lang": "es-MX",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
